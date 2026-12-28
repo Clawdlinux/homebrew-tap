@@ -6,23 +6,23 @@ class Atticdb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.1/atticdb-aarch64-apple-darwin.tar.gz"
-      sha256 "53bdb4338bf883a32706928785d715dc083323a4d19c936207c6c64d21aecc54"
+      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.2/atticdb-aarch64-apple-darwin.tar.gz"
+      sha256 "73ddccf7959e0fcc12e764b1e4ee1f08d2e8d9ec11c23486eec8b9d74b5b38a1"
     end
     on_intel do
-      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.1/atticdb-x86_64-apple-darwin.tar.gz"
-      sha256 "bba4ea63e2bc14788a66db28eac9777d22cabcad877de89974cb2726382861fc"
+      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.2/atticdb-x86_64-apple-darwin.tar.gz"
+      sha256 "92d3232b82f8ab6192cd1df1c44ad65d34e90d8cc1e1ef14801a94030a6251e8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.1/atticdb-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "710d829df333e29325416759ce144f46c6aa0ad57919c6c5bab1b22d291c2e25"
+      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.2/atticdb-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e965ad75c88c1767a31e4c0c4cf9fe65b9be8be9cacd8c0c5952d9146db9ed03"
     end
     on_intel do
-      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.1/atticdb-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d6388a28b65708b2aa61fcbca67b9587385fcc0a789875a31876349d2b7feca0"
+      url "https://github.com/Clawdlinux/atticdb/releases/download/v0.4.2/atticdb-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a5960e1e85a441e084b863d1b28ebcf52bb7acea24f8362864e804332dd0cd73"
     end
   end
 
